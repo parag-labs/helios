@@ -1,0 +1,7 @@
+{
+  "ingest": {
+    "events": 1000000,
+    "seconds": 3.962,
+    "events_per_sec": 252402
+  }
+}
